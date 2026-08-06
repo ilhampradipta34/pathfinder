@@ -1,0 +1,41 @@
+/* Loads Tailwind's utility classes used throughout the application. */
+@import "tailwindcss";
+
+/* Shared colour tokens for the default application theme. */
+:root {
+  --background: #f7f9fc;
+  --foreground: #172033;
+}
+
+/* Makes the colour tokens available as Tailwind theme values. */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+/* Applies the default background, text colour, and font to every page. */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Ensures element dimensions include padding and borders consistently. */
+* {
+  box-sizing: border-box;
+}
+
+/* Decorative gradient background for the home-page hero section. */
+.mesh {
+  background:
+    radial-gradient(circle at 5% 5%, #dbeafe 0, transparent 29%),
+    radial-gradient(circle at 90% 15%, #e0e7ff 0, transparent 25%), #f8fafc;
+}
+
+/* Decorative grid overlay for the home-page hero section. */
+.grid-pattern {
+  background-image:
+    linear-gradient(#dbeafe66 1px, transparent 1px),
+    linear-gradient(90deg, #dbeafe66 1px, transparent 1px);
+  background-size: 32px 32px;
+}
